@@ -47,6 +47,7 @@ hashtags:
 
 # Texto de la placa final (se elige uno al azar)
 cta_lines:
+  - "¡Llamanos!"
   - "Llamanos, tenemos la solución"
   - "Escribinos por WhatsApp"
   - "Pedí tu visita técnica hoy"
@@ -56,10 +57,12 @@ cta_lines:
   - "Pedí tu presupuesto por WhatsApp"
   - "Tu aire en buenas manos"
 
-# Lo que dice la voz en la placa final (corto: el reel dura 7-9 s). {tel} = teléfono hablado
+# Lo que dice la voz en la placa final. Corto y con energía. La voz NO lee el teléfono:
+# el número solo se ve en pantalla.
 cta_voz:
-  - "Llamá a Clima Tuc: {tel}."
-  - "Clima Tuc, Tucumán: {tel}."
-  - "Escribinos al {tel}."
-  - "Llamanos, tenemos la solución: {tel}."
-  - "Clima Tuc te lo soluciona: {tel}."
+  - "¡Llamanos!"
+  - "¡Escribinos!"
+  - "¡Llamanos, tenemos la solución!"
+  - "¡Clima Tuc te lo soluciona!"
+  - "¡Escribinos por WhatsApp!"
+  - "¡Clima Tuc, en todo Tucumán!"

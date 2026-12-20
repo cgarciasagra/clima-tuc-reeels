@@ -1,0 +1,65 @@
+# ─────────────────────────────────────────────
+#  Datos de marca de Clima Tuc
+# ─────────────────────────────────────────────
+name: "CLIMA TUC"
+tagline: "Servicio técnico de aire acondicionado"
+city: "Tucumán"
+phone_display: "381 456-2329"
+phone_raw: "3814562329"
+whatsapp_link: "https://wa.me/5493814562329"
+# Cómo dice el número la voz (pausado y claro)
+phone_spoken: "tres ocho uno, cuatro cinco seis, veintitrés veintinueve"
+
+# Zonas que se nombran en placas y textos (se rotan)
+zones:
+  - "San Miguel de Tucumán"
+  - "Yerba Buena"
+  - "Tafí Viejo"
+  - "Banda del Río Salí"
+  - "Alderetes"
+  - "Las Talitas"
+  - "Lules"
+
+# Paletas de color: cada reel elige una al azar para variar el estilo
+palettes:
+  - { primary: "#0EA5E9", accent: "#FACC15", dark: "#0B1220" }   # celeste / amarillo
+  - { primary: "#2563EB", accent: "#F97316", dark: "#0A0F1F" }   # azul / naranja
+  - { primary: "#06B6D4", accent: "#FFFFFF", dark: "#062A33" }   # turquesa / blanco
+  - { primary: "#1D4ED8", accent: "#22D3EE", dark: "#08122B" }   # azul / cian
+
+# Hashtags: siempre van los "fixed" + algunos al azar de "pool"
+hashtags:
+  fixed: ["#Tucuman", "#ClimaTuc", "#AireAcondicionado"]
+  pool:
+    - "#SanMiguelDeTucuman"
+    - "#YerbaBuena"
+    - "#TafiViejo"
+    - "#ServicioTecnico"
+    - "#TecnicoDeAire"
+    - "#CalorEnTucuman"
+    - "#Climatizacion"
+    - "#Refrigeracion"
+    - "#Split"
+    - "#MantenimientoDeAire"
+    - "#InstalacionDeAire"
+    - "#TucumanArgentina"
+  pool_count: 6
+
+# Texto de la placa final (se elige uno al azar)
+cta_lines:
+  - "Llamanos, tenemos la solución"
+  - "Escribinos por WhatsApp"
+  - "Pedí tu visita técnica hoy"
+  - "Atención rápida en todo Tucumán"
+  - "Consultá sin compromiso"
+  - "Te lo solucionamos hoy"
+  - "Pedí tu presupuesto por WhatsApp"
+  - "Tu aire en buenas manos"
+
+# Lo que dice la voz en la placa final (corto: el reel dura 7-9 s). {tel} = teléfono hablado
+cta_voz:
+  - "Llamá a Clima Tuc: {tel}."
+  - "Clima Tuc, Tucumán: {tel}."
+  - "Escribinos al {tel}."
+  - "Llamanos, tenemos la solución: {tel}."
+  - "Clima Tuc te lo soluciona: {tel}."

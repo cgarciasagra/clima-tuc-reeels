@@ -1,0 +1,416 @@
+# ─────────────────────────────────────────────────────────────────────
+#  Guiones de reels. Cada reel elige un guion (sin repetir los últimos) y,
+#  dentro de cada escena, UNA frase de "texts" y UNA imagen de "prompts".
+#  Cada combinación es distinta y la imagen siempre muestra lo que dice el texto.
+#
+#  texts   → frases que se ven en pantalla (se elige una al azar)
+#  prompts → qué muestra la imagen generada (en inglés: los modelos responden
+#            mejor). El sistema le suma al azar: lugar de Tucumán, luz, cámara,
+#            persona, y el técnico siempre con mameluco azul.
+#  months  → (opcional) meses en que se puede usar (1-12)
+#  captions→ textos posibles de la publicación (se elige uno)
+#
+#  Podés agregar frases o imágenes en cualquier escena: cuantas más, más variedad.
+# ─────────────────────────────────────────────────────────────────────
+
+- id: no_enfria
+  months: [9, 10, 11, 12, 1, 2, 3, 4]
+  scenes:
+    - texts:
+        - "¿Tu aire acondicionado no enfría?"
+        - "¿Tu aire tira aire caliente?"
+        - "¿Prendés el aire y no pasa nada?"
+        - "¿Tu split ya no enfría como antes?"
+      prompts:
+        - "a family with two kids sweating on a sofa, fanning themselves with paper fans and a magazine, a wall-mounted split air conditioner above them"
+        - "a tired man sweating on a sofa pointing a remote control at a split air conditioner, frustrated face, shirt wet with sweat"
+        - "a woman standing under a split air conditioner holding her hand up to feel the air, disappointed expression, hot room"
+        - "a grandmother fanning herself with a hand fan in an armchair, a glass of cold water on the table, split air conditioner on the wall"
+    - texts:
+        - "Con el calor tucumano no podés esperar"
+        - "En Tucumán el calor no perdona"
+        - "No pases otra noche sin dormir"
+        - "Ni el ventilador te salva"
+      prompts:
+        - "a family in a hot living room fanning themselves, kids lying on the cool tiled floor, an electric fan blowing, heat"
+        - "a couple lying awake in bed at night sweating, sheets pushed aside, a split air conditioner on the wall, dim light"
+        - "a man drinking cold water from a bottle in a hot kitchen, sweat on his forehead, sunlight through the window"
+        - "an electric pedestal fan blowing toward a sweaty teenager doing homework at a table in a hot room"
+    - texts:
+        - "Revisamos gas, filtros y placa"
+        - "Diagnóstico completo a domicilio"
+        - "Lo dejamos enfriando como nuevo"
+        - "Técnicos especializados en splits"
+      prompts:
+        - "an HVAC technician checking a split air conditioner indoor unit with a refrigerant pressure gauge manifold, standing on a small ladder"
+        - "an HVAC technician opening the front cover of a wall-mounted split air conditioner to inspect the filters"
+        - "an HVAC technician measuring the cold air temperature coming out of a split air conditioner with a digital thermometer, smiling"
+        - "an HVAC technician kneeling next to an outdoor air conditioner condenser unit connecting gauge hoses"
+  captions:
+    - "¿Tu aire no enfría como antes? Con este calor tucumano no hay que esperar. Hacemos diagnóstico completo: carga de gas, limpieza de filtros, revisión de placa y más."
+    - "Si tu split tira aire pero no enfría, puede ser falta de gas, filtros tapados o una falla de placa. Vamos a tu casa, lo revisamos y te decimos qué tiene."
+    - "No te bancás otra noche de calor. Revisamos tu aire acondicionado a domicilio y lo dejamos enfriando como el primer día."
+
+- id: gotea
+  scenes:
+    - texts:
+        - "¿Tu aire gotea agua?"
+        - "¿Te cae agua del split?"
+        - "¿Aparece un charco abajo del aire?"
+      prompts:
+        - "water drops dripping from the bottom of an indoor split air conditioner unit onto a tiled floor, a small puddle, close-up"
+        - "a woman placing a bucket under a dripping split air conditioner in a bedroom, annoyed expression"
+        - "a wet stain on a painted wall under a split air conditioner, water running down, close-up"
+    - texts:
+        - "Puede ser el drenaje o falta de limpieza"
+        - "El agua arruina paredes y muebles"
+        - "No lo dejes pasar"
+      prompts:
+        - "a damaged wooden dresser with water marks under a split air conditioner, close-up"
+        - "close-up of a clogged white condensate drain hose of an air conditioner with dirt and slime"
+        - "a man wiping a puddle of water from the floor with a mop under a split air conditioner"
+    - texts:
+        - "Destapamos el drenaje en una visita"
+        - "Lo solucionamos hoy mismo"
+        - "Limpieza de bandeja y desagüe"
+      prompts:
+        - "an HVAC technician cleaning the drain pipe of a split air conditioner with a small pump and tools"
+        - "an HVAC technician on a ladder cleaning the drain tray of an open split air conditioner indoor unit"
+        - "a smiling HVAC technician shaking hands with a homeowner next to a repaired split air conditioner"
+  captions:
+    - "Si tu aire gotea, no lo dejes pasar: puede dañar paredes y muebles. Destapamos drenajes, limpiamos bandejas y dejamos el equipo funcionando como nuevo."
+    - "Un aire que gotea casi siempre tiene el drenaje tapado o le falta limpieza. Lo resolvemos en una sola visita."
+
+- id: ruido
+  scenes:
+    - texts:
+        - "¿Tu aire hace ruidos raros?"
+        - "¿Tu split hace ruido y no te deja dormir?"
+        - "¿Escuchás zumbidos o golpeteos en el aire?"
+      prompts:
+        - "a woman at night in bed covering her ears with a pillow, a split air conditioner on the wall, annoyed expression"
+        - "a man standing on his balcony looking worried at a vibrating outdoor air conditioner unit"
+        - "a child waking up at night in bed looking at a noisy split air conditioner on the wall"
+    - texts:
+        - "Un ruido hoy es una rotura mañana"
+        - "Puede ser el ventilador o el compresor"
+        - "Mejor revisarlo a tiempo"
+      prompts:
+        - "close-up of the fan blades of an outdoor air conditioner condenser unit, dusty, a bit worn"
+        - "an outdoor air conditioner unit on a wall bracket with loose screws, close-up"
+        - "the compressor inside an open outdoor air conditioner unit, metal pipes, close-up"
+    - texts:
+        - "Diagnóstico profesional a domicilio"
+        - "Lo revisamos y te damos presupuesto"
+        - "Técnicos con experiencia en Tucumán"
+      prompts:
+        - "an HVAC technician inspecting the fan of an outdoor air conditioner condenser unit with a flashlight"
+        - "an HVAC technician tightening the mounting bracket of an outdoor air conditioner unit with a wrench"
+        - "an HVAC technician listening closely to an indoor split unit while holding a screwdriver"
+  captions:
+    - "Ruidos, vibraciones o zumbidos son la primera señal de que algo anda mal. Revisamos ventiladores, compresor y soportes antes de que la rotura sea mayor."
+    - "Si tu aire empezó a hacer ruido, es momento de revisarlo. Un arreglo a tiempo te ahorra un problema grande."
+
+- id: limpieza
+  scenes:
+    - texts:
+        - "¿Hace cuánto no limpiás tu aire?"
+        - "¿Sabés lo que hay adentro de tu split?"
+        - "¿Tu aire tiene un año sin service?"
+      prompts:
+        - "extreme close-up of a very dirty dusty air conditioner filter being pulled out of a split unit by a hand"
+        - "a surprised woman looking at a dirty grey filter she just removed from a split air conditioner"
+        - "close-up of dust and dirt covering the vents of a wall-mounted split air conditioner"
+    - texts:
+        - "Filtros sucios = más consumo y menos frío"
+        - "Polvo, ácaros y bacterias"
+        - "Así trabaja forzado y gasta más"
+      prompts:
+        - "close-up of a dirty air conditioner evaporator coil full of dust and lint"
+        - "a technician washing an air conditioner filter in a sink, dirty water and dust coming off"
+        - "a child sneezing in a living room under a split air conditioner, mother looking worried"
+    - texts:
+        - "Limpieza y mantenimiento completo"
+        - "Lo dejamos impecable"
+        - "Service completo en tu casa"
+      prompts:
+        - "an HVAC technician spraying cleaning foam on the evaporator coil of an open split air conditioner, protective plastic bag below"
+        - "an HVAC technician washing a split air conditioner with a pressure sprayer, plastic collection bag catching dirty water"
+        - "an HVAC technician putting a clean filter back into a split air conditioner, satisfied smile"
+  captions:
+    - "Un aire sucio enfría menos, consume más luz y acumula bacterias. Hacemos limpieza profunda de filtros, serpentina y bandeja de tu equipo."
+    - "Te recomendamos hacer el service de tu aire al menos una vez por año. Enfría mejor, gasta menos y dura más."
+
+- id: gas
+  months: [9, 10, 11, 12, 1, 2, 3, 4]
+  scenes:
+    - texts:
+        - "¿Le falta gas a tu aire?"
+        - "¿Se congelan los caños del aire?"
+        - "¿Tira aire pero no enfría?"
+      prompts:
+        - "frost and ice forming on the copper pipes of an outdoor air conditioner unit, close-up"
+        - "a man touching the warm air coming from a split air conditioner with a confused face"
+        - "ice on the service valves of an outdoor air conditioner unit on a balcony, close-up"
+    - texts:
+        - "Detectamos fugas y cargamos gas"
+        - "Carga de gas con medición exacta"
+        - "Buscamos la pérdida y la reparamos"
+      prompts:
+        - "an HVAC technician connecting a refrigerant gas cylinder and a manifold gauge to an outdoor air conditioner unit"
+        - "an HVAC technician applying soap bubbles to copper pipe joints to detect a refrigerant leak, close-up"
+        - "an HVAC technician reading a digital refrigerant scale and gauges next to an outdoor unit"
+    - texts:
+        - "Tu equipo enfriando como el primer día"
+        - "Volvé a disfrutar el fresquito"
+        - "Frío del bueno otra vez"
+      prompts:
+        - "a happy family relaxing in a cool bright living room with a split air conditioner running"
+        - "a woman reading a book comfortably on a sofa under a running split air conditioner, relaxed"
+        - "kids playing happily on the floor of a cool living room with a split air conditioner on the wall"
+  captions:
+    - "Si tu aire tira aire pero no enfría, puede faltarle gas. Buscamos la fuga, la reparamos y hacemos la carga correcta para tu equipo."
+    - "Cargar gas sin reparar la fuga es tirar la plata. Primero encontramos la pérdida y después cargamos lo justo."
+
+- id: instalacion
+  scenes:
+    - texts:
+        - "¿Compraste un aire nuevo?"
+        - "¿Te mudaste y necesitás mover el aire?"
+        - "¿Querés sumar un split en otro ambiente?"
+      prompts:
+        - "a new boxed split air conditioner standing in the living room of a home, a couple looking at it"
+        - "a moving day scene with boxes and an uninstalled split air conditioner leaning on a wall"
+        - "an empty bedroom wall where a split air conditioner will be installed, a man measuring with a tape"
+    - texts:
+        - "Instalación profesional y prolija"
+        - "Soportes, cañerías y vacío como corresponde"
+        - "Sin roturas ni desprolijidades"
+      prompts:
+        - "two HVAC technicians installing an indoor split air conditioner unit on a wall using a level and a drill"
+        - "an HVAC technician connecting a vacuum pump to an air conditioner installation, gauges, close-up"
+        - "an HVAC technician mounting an outdoor air conditioner unit on wall brackets on a terrace"
+    - texts:
+        - "Con garantía de trabajo"
+        - "Listo para disfrutar"
+        - "Tu aire bien instalado dura más"
+      prompts:
+        - "a newly installed clean split air conditioner on a wall of a modern bedroom, neat pipe cover, soft daylight"
+        - "an HVAC technician handing the remote control to a smiling homeowner under a newly installed split"
+        - "a family enjoying their living room with a newly installed split air conditioner"
+  captions:
+    - "Una mala instalación acorta la vida de tu equipo. Instalamos tu split con soportes, cañerías y vacío como corresponde."
+    - "Instalaciones, desinstalaciones y traslados de aire acondicionado. Trabajo prolijo y con garantía."
+
+- id: no_prende
+  scenes:
+    - texts:
+        - "¿Tu aire no prende?"
+        - "¿Apretás el control y no responde?"
+        - "¿Tu split titila y no arranca?"
+      prompts:
+        - "a man pointing a remote control at a split air conditioner that is off, puzzled expression"
+        - "a woman pressing the buttons of an air conditioner remote control, frustrated, split unit off on the wall"
+        - "close-up of a blinking indicator light on a split air conditioner display panel"
+    - texts:
+        - "Revisamos placa, capacitor y conexiones"
+        - "Puede ser una falla eléctrica"
+        - "Encontramos la falla rápido"
+      prompts:
+        - "close-up of a technician testing the electronic control board of an air conditioner with a digital multimeter"
+        - "close-up of a swollen capacitor inside an outdoor air conditioner unit"
+        - "an HVAC technician checking electrical wires of a split air conditioner with a voltage tester"
+    - texts:
+        - "Reparación con repuestos de calidad"
+        - "Presupuesto antes de reparar"
+        - "Lo dejamos funcionando"
+      prompts:
+        - "an HVAC technician replacing a capacitor inside an outdoor air conditioner unit, toolbox nearby"
+        - "an HVAC technician explaining a repair to a homeowner in the living room, pointing at a split"
+        - "a split air conditioner turned on with its display lit, a technician smiling with thumbs up"
+  captions:
+    - "Que tu aire no encienda puede ser un capacitor, la placa o una conexión. Hacemos el diagnóstico y te damos el presupuesto antes de reparar."
+    - "Si tu aire no responde al control, no lo des por perdido. Muchas veces se repara."
+
+- id: olor
+  scenes:
+    - texts:
+        - "¿Sale olor feo de tu aire?"
+        - "¿Tu aire tiene olor a humedad?"
+        - "¿Prendés el split y huele raro?"
+      prompts:
+        - "a woman wrinkling her nose with a disgusted expression standing below a split air conditioner"
+        - "a man covering his nose with his hand in a bedroom with a split air conditioner running"
+        - "a couple on the sofa looking at each other with disgust under a split air conditioner"
+    - texts:
+        - "Hongos y bacterias en el equipo"
+        - "Eso lo respirás todos los días"
+        - "La humedad acumula suciedad"
+      prompts:
+        - "close-up of a dirty air conditioner blower wheel with black mold and dust"
+        - "close-up of mold spots on the louvers of a split air conditioner"
+        - "a child sleeping in a bedroom with a dirty split air conditioner above the bed"
+    - texts:
+        - "Limpieza profunda y desinfección"
+        - "Aire limpio para tu familia"
+        - "Chau olor, hola aire puro"
+      prompts:
+        - "an HVAC technician wearing gloves cleaning the blower of a split air conditioner with a pressure sprayer"
+        - "an HVAC technician spraying disinfectant into a split air conditioner"
+        - "a family breathing comfortably and smiling in a fresh, clean living room with a split"
+  captions:
+    - "El olor a humedad del aire es señal de hongos y bacterias. Hacemos limpieza profunda y desinfección para que respires aire limpio en tu casa."
+    - "Si tu aire tiene olor, necesita limpieza. Lo desarmamos, lavamos y desinfectamos."
+
+- id: verano
+  months: [10, 11, 12, 1, 2]
+  scenes:
+    - texts:
+        - "Se vienen los 40° en Tucumán"
+        - "Llegó el calor tucumano"
+        - "¿Tu aire está listo para el verano?"
+      prompts:
+        - "a scorching summer sun over a street with trees, heat haze, people walking with umbrellas for shade"
+        - "a street thermometer display showing a very high temperature on a sunny day, palm and lapacho trees"
+        - "a family arriving home sweating on a hot sunny afternoon, carrying shopping bags"
+    - texts:
+        - "Prepará tu aire antes del calor fuerte"
+        - "No esperes a que se rompa"
+        - "El mantenimiento previene roturas"
+      prompts:
+        - "an HVAC technician doing a pre-season maintenance check on a split air conditioner in a living room"
+        - "an HVAC technician cleaning an outdoor air conditioner condenser with a brush"
+        - "an HVAC technician checking an air conditioner and writing on a clipboard"
+    - texts:
+        - "Agendá tu mantenimiento"
+        - "Pasá un verano fresquito"
+        - "Dormí tranquilo todo el verano"
+      prompts:
+        - "a family sleeping comfortably in a cool bedroom with a split air conditioner on the wall, night, soft blue light"
+        - "friends enjoying a cool living room with drinks while it's sunny outside, split on the wall"
+        - "a smiling woman relaxing in a cool home office with a split air conditioner running"
+  captions:
+    - "El verano tucumano no perdona. Hacé el mantenimiento ahora y evitá quedarte sin aire en el peor momento."
+    - "Antes del calor fuerte, preparamos tu aire: limpieza, control de gas y revisión eléctrica."
+
+- id: comercios
+  scenes:
+    - texts:
+        - "¿Tenés un local u oficina?"
+        - "¿Tu negocio necesita aire?"
+        - "¿Tus clientes pasan calor?"
+      prompts:
+        - "a small retail shop interior with customers fanning themselves, a split air conditioner on the wall"
+        - "a hair salon interior on a hot day with a split air conditioner on the wall, customers"
+        - "a small office with employees sweating at their desks, papers used as fans"
+    - texts:
+        - "Clientes cómodos compran más"
+        - "Un equipo cómodo rinde más"
+        - "El calor espanta a los clientes"
+      prompts:
+        - "a modern office with employees working comfortably, air conditioners on the wall, bright daylight"
+        - "a pleasant cool clothing store with relaxed customers browsing"
+        - "a café interior with customers relaxing comfortably, split air conditioner on the wall"
+    - texts:
+        - "Servicio técnico para comercios"
+        - "Mantenimiento para empresas"
+        - "Atención rápida para negocios"
+      prompts:
+        - "an HVAC technician on a ladder servicing an air conditioner in a commercial space"
+        - "an HVAC technician servicing several outdoor air conditioner units on a building rooftop"
+        - "an HVAC technician talking with a shop owner at the counter, toolbox in hand"
+  captions:
+    - "Mantenemos los equipos de tu comercio u oficina para que tus clientes y tu equipo estén cómodos todo el año."
+    - "Planes de mantenimiento para locales, oficinas y consultorios en Tucumán."
+
+- id: urgencia
+  months: [10, 11, 12, 1, 2, 3]
+  scenes:
+    - texts:
+        - "¿Se cortó el aire en pleno calor?"
+        - "¿Se te rompió el aire justo ahora?"
+        - "¿Te quedaste sin aire con 38°?"
+      prompts:
+        - "a sweaty man sitting in a hot dark living room at night, a split air conditioner off, using phone light"
+        - "a mother fanning a baby in a hot bedroom, split air conditioner off on the wall"
+        - "an elderly couple fanning themselves on the sofa on a very hot afternoon"
+    - texts:
+        - "Atención rápida en Tucumán"
+        - "Vamos a tu casa"
+        - "Respondemos rápido"
+      prompts:
+        - "an HVAC technician arriving with a toolbox at the front of a house with a small white van, sunny day"
+        - "an HVAC technician ringing the doorbell of a house holding a toolbox"
+        - "an HVAC technician walking into a living room greeted by a relieved family"
+    - texts:
+        - "Técnicos con experiencia"
+        - "Lo resolvemos en el momento"
+        - "Volvé a estar fresco"
+      prompts:
+        - "a confident HVAC technician portrait holding a manifold gauge, next to an outdoor air conditioner unit"
+        - "an HVAC technician repairing an outdoor air conditioner unit with concentration"
+        - "a relieved family enjoying cool air in their living room after a repair"
+  captions:
+    - "Si tu aire dejó de andar justo cuando más lo necesitás, llamanos. Atendemos rápido en San Miguel de Tucumán y alrededores."
+    - "Sabemos lo que es quedarse sin aire en pleno verano tucumano. Te atendemos lo antes posible."
+
+- id: no_calienta
+  months: [5, 6, 7, 8]
+  scenes:
+    - texts:
+        - "¿Tu aire no calienta?"
+        - "¿Tu frío-calor solo tira frío?"
+        - "¿Pasás frío aunque tengas aire?"
+      prompts:
+        - "a person wrapped in a blanket on a sofa in a cold living room, holding a remote control under a split"
+        - "a family wearing jackets inside the house in winter, split air conditioner on the wall"
+        - "a woman blowing on her cold hands next to a split air conditioner, winter"
+    - texts:
+        - "El invierno también se arregla"
+        - "Puede ser la válvula inversora"
+        - "Lo revisamos completo"
+      prompts:
+        - "an HVAC technician checking a heat pump outdoor unit on a cloudy winter day"
+        - "an HVAC technician testing a split air conditioner in heating mode with a thermometer"
+        - "close-up of the reversing valve inside an outdoor air conditioner unit"
+    - texts:
+        - "Reparación de frío-calor"
+        - "Pasá el invierno calentito"
+        - "Calor en toda la casa"
+      prompts:
+        - "a family warm and comfortable in a cozy living room in winter, split air conditioner on the wall"
+        - "kids playing on a rug in a warm living room, winter evening"
+        - "a couple drinking mate comfortably on the sofa in a warm living room"
+  captions:
+    - "Si tu equipo frío-calor no calienta, revisamos válvula inversora, gas y placa. ¡Pasá el invierno calentito!"
+    - "Tu aire también es tu calefacción. Si no calienta, lo reparamos."
+
+- id: factura
+  scenes:
+    - texts:
+        - "¿Te llegó cara la luz?"
+        - "¿Tu aire te dispara la factura?"
+        - "¿Gastás mucho de luz con el aire?"
+      prompts:
+        - "a worried man at a kitchen table looking at an electricity bill on paper, calculator nearby"
+        - "a woman looking at an electricity bill on her phone with a shocked expression"
+        - "a couple reviewing bills at the dining table, concerned"
+    - texts:
+        - "Un aire sin mantenimiento gasta más"
+        - "Filtros sucios = más consumo"
+        - "Tu equipo trabaja de más"
+      prompts:
+        - "a split air conditioner in a living room with visible dust on the vents, close-up"
+        - "close-up of an electricity meter spinning fast, outside a house"
+        - "a dirty clogged air conditioner filter held up to the light, close-up"
+    - texts:
+        - "Mantenimiento = ahorro"
+        - "Enfría mejor y gasta menos"
+        - "Cuidá tu bolsillo"
+      prompts:
+        - "a relaxed man smiling in a cool living room with a clean split air conditioner running"
+        - "an HVAC technician cleaning a split air conditioner while a homeowner watches"
+        - "a happy woman looking at a lower electricity bill, smiling"
+  captions:
+    - "Un equipo con filtros sucios o poco gas trabaja de más y eso se nota en la factura. Con un buen mantenimiento enfría mejor y gasta menos."
+    - "Un service a tiempo hace que tu aire consuma menos. Tu bolsillo lo nota."

@@ -1,0 +1,6 @@
+out/
+__pycache__/
+*.pyc
+.env
+assets/fonts/*.ttf
+assets/voces/*.onnx*

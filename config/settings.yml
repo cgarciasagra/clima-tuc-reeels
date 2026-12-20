@@ -1,0 +1,89 @@
+# ─────────────────────────────────────────────
+#  Ajustes técnicos
+# ─────────────────────────────────────────────
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  escenas_por_reel: 2     # imágenes por reel: problema + solución (más la placa final)
+  scene_seconds: 2.5      # duración mínima de cada escena con imagen
+  cta_seconds: 3.0        # duración mínima de la placa final
+  crossfade_seconds: 0.25
+  min_total: 7.0          # el reel dura entre 7 y 9 segundos
+  max_total: 9.0
+
+# Orden de generadores de imágenes. Se usa el primero que funcione.
+#   cloudflare   → Workers AI (FLUX.2), cupo gratis compartido con Nexsal
+#   openai       → gpt-image-1 (pago, solo si cargás OPENAI_API_KEY)
+#   pollinations → gratis, calidad menor (quitado: no es hiperrealista)
+#   placeholder  → fondo de color, solo para pruebas (nunca se publica)
+image_providers: ["cloudflare", "openai", "placeholder"]
+
+cloudflare:
+  # Se prueban en orden. klein-9b = más realista. klein-4b = respaldo barato.
+  models:
+    - "@cf/black-forest-labs/flux-2-klein-9b"
+    - "@cf/black-forest-labs/flux-2-klein-4b"
+  width: 864            # 864x1536 = 9:16. ~1.545 neuronas por imagen → ~3.090 por reel (2 imágenes)
+  height: 1536
+  guidance: 4.0
+
+# Banco de imágenes (cupo de Cloudflare compartido con Nexsal)
+# Las imágenes se generan por tandas y se guardan en banco/. Los reels las consumen.
+# Llenado automático con "histéresis":
+#   - si quedan <= minimo imágenes sin usar → Clima Tuc genera hasta imagenes_por_dia por día
+#   - cuando llega a objetivo → deja de generar y el cupo queda libre para Nexsal
+# Con 2 reels por día se usan 4 imágenes por día.
+banco:
+  activo: true
+  minimo: 24              # ~6 días de reels: ahí vuelve a llenar
+  objetivo: 90            # ~22 días de reels guardados
+  imagenes_por_dia: 6     # ~9.300 neuronas con klein-9b (el máximo que entra en el cupo diario)
+  proveedores: ["cloudflare"]
+  generar_en_vivo: true   # si el banco no tiene imagen para una escena, la genera en el momento
+  borrar_usadas_tras_dias: 7
+
+# Reparto del cupo de Cloudflare con Nexsal (alternancia de días: ya no hace falta con el banco).
+#   off  → Clima Tuc genera TODOS los días (configuración actual)
+#   odd  → solo días impares (Nexsal usa los pares)
+#   even → solo días pares (Nexsal usa los impares)
+# Si algún día Nexsal vuelve a necesitar cupo, cambiá a "odd".
+cupo_compartido:
+  dias_clima_tuc: "off"
+
+openai:
+  model: "gpt-image-1"
+  size: "1024x1536"       # vertical
+  quality: "medium"       # low | medium | high  (high cuesta más)
+
+pollinations:
+  model: "flux"
+  width: 1080
+  height: 1920
+
+# Cuántos guiones recientes no se repiten
+avoid_last_templates: 6
+
+meta:
+  graph_version: "v27.0"  # versión actual de la API de Meta (dic 2026)
+  publish_facebook: true
+  publish_instagram: true
+  share_to_feed: true      # Instagram: mostrar el reel también en el feed
+
+# Locución con acento rioplatense (voces argentinas de Microsoft, gratis y sin clave)
+voz:
+  activa: true
+  obligatoria: true        # si no se pudo generar la voz, no se publica el reel
+  # edge  = voces argentinas de Microsoft (Tomás / Elena), gratis
+  # piper = voz argentina Daniela, corre sin internet dentro de GitHub (respaldo garantizado)
+  # azure = mismas voces de Microsoft por el servicio oficial (opcional, con clave)
+  proveedores: ["edge", "piper", "azure"]
+  voces:
+    - { nombre: "es-AR-TomasNeural", velocidad: "+15%", tono: "+0Hz" }
+    - { nombre: "es-AR-ElenaNeural", velocidad: "+12%", tono: "+2Hz" }
+
+# Música de fondo pop movida
+#   generada → se compone una base pop nueva en cada reel (sin derechos de autor)
+#   carpeta  → usa tus .mp3 de assets/music (si no hay, se genera)
+musica:
+  modo: "generada"

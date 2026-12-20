@@ -57,9 +57,17 @@ def choose_variants(tpl, state, rng):
     recent_p = set(state.get("imagenes", [])[-120:])
     scenes = []
     for sc in tpl["scenes"]:
-        text = pick_fresh(sc.get("texts") or sc.get("text"), recent_t, rng)
-        prompt = pick_fresh(sc.get("prompts") or sc.get("prompt"), recent_p, rng)
-        scenes.append({"text": text, "prompt": prompt})
+        if "variantes" in sc:
+            # Cada frase trae sus propias imágenes: la imagen siempre coincide con el texto
+            vs = sc["variantes"]
+            frescas = [v for v in vs if v["texto"] not in recent_t] or vs
+            v = rng.choice(frescas)
+            prompt = pick_fresh(v["prompts"], recent_p, rng)
+            scenes.append({"text": v["texto"], "prompt": prompt, "prompts_ok": list(v["prompts"])})
+        else:
+            text = pick_fresh(sc.get("texts") or sc.get("text"), recent_t, rng)
+            prompt = pick_fresh(sc.get("prompts") or sc.get("prompt"), recent_p, rng)
+            scenes.append({"text": text, "prompt": prompt, "prompts_ok": list(sc.get("prompts") or [prompt])})
     caption = pick_fresh(tpl.get("captions") or tpl.get("caption"), set(), rng)
     return scenes, caption
 
@@ -94,7 +102,7 @@ def main():
     if args.list:
         for t in templates:
             first = t["scenes"][0]
-            hooks = first.get("texts") or [first.get("text")]
+            hooks = [v["texto"] for v in first["variantes"]] if "variantes" in first else (first.get("texts") or [first.get("text")])
             print(f"{t['id']:13s} {len(hooks)} ganchos · ej: {hooks[0]}")
         return
 
@@ -127,7 +135,7 @@ def main():
     images, prompts, providers = [], [], []
     for i, sc in enumerate(scenes):
         print(f" • Escena {i + 1}: {sc['text']}")
-        desde_banco = bank.tomar(banco_idx, tpl["id"], idx_escenas[i], rng) if banco_idx else None
+        desde_banco = bank.tomar(banco_idx, tpl["id"], idx_escenas[i], rng, sc["prompts_ok"]) if banco_idx else None
         if desde_banco:
             img, prompt = desde_banco
             prov = "banco"

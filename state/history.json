@@ -1,19 +1,24 @@
 {
   "templates": [
     "factura",
-    "verano"
+    "verano",
+    "instalacion"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
     "Enfría mejor y gasta menos",
     "Llegó el calor tucumano",
-    "Dormí tranquilo todo el verano"
+    "Dormí tranquilo todo el verano",
+    "¿Te mudaste con tu split?",
+    "Te lo instalamos ya"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
     "an HVAC technician cleaning a split air conditioner while a homeowner watches",
     "a family arriving home sweating on a hot sunny afternoon, carrying shopping bags",
-    "friends enjoying a cool living room with drinks while it's sunny outside, split on the wall"
+    "friends enjoying a cool living room with drinks while it's sunny outside, split on the wall",
+    "a couple in a new apartment surrounded by moving boxes, an uninstalled split air conditioner unit on the floor",
+    "a newly installed clean split air conditioner on a wall of a modern bedroom, neat pipe cover, soft daylight"
   ],
   "runs": [
     {
@@ -49,6 +54,25 @@
       "published": {
         "facebook": "1962208815160518",
         "instagram": "18023461589955747"
+      }
+    },
+    {
+      "date": "2026-12-20T20:20-03:00",
+      "template": "instalacion",
+      "seed": 1797808839,
+      "images": [
+        "cloudflare",
+        "cloudflare"
+      ],
+      "textos": [
+        "¿Te mudaste con tu split?",
+        "Te lo instalamos ya"
+      ],
+      "voz": "es-AR-ElenaNeural",
+      "file": "climatuc-20261220-2020-instalacion.mp4",
+      "published": {
+        "facebook": "1194711126467328",
+        "instagram": "17871376197680497"
       }
     }
   ]

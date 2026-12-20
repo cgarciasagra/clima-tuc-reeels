@@ -18,6 +18,60 @@
    "proveedor": "cloudflare",
    "creada": "2026-12-20",
    "usada": false
+  },
+  {
+   "archivo": "banco/instalacion/0/ff39c40ce9.jpg",
+   "guion": "instalacion",
+   "escena": 0,
+   "prompt": "a couple in a new apartment surrounded by moving boxes, an uninstalled split air conditioner unit on the floor, inside a house in Tafí Viejo, Tucumán, Argentina, with brick walls and tiled floors, bright natural midday light, shot on Sony A7 IV, 50mm f/1.4, natural colors, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-20",
+   "usada": false
+  },
+  {
+   "archivo": "banco/ruido/2/6c09bc70a5.jpg",
+   "guion": "ruido",
+   "escena": 2,
+   "prompt": "an HVAC technician listening closely to an indoor split unit while holding a screwdriver, in a bright Argentine home in Tucumán with large windows and plants, soft golden hour light through the window, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, the technician is a young Latin American woman with her hair tied back, wearing a navy blue one-piece work coverall (mameluco) with reflective stripes, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-20",
+   "usada": false
+  },
+  {
+   "archivo": "banco/no_enfria/0/44b812c052.jpg",
+   "guion": "no_enfria",
+   "escena": 0,
+   "prompt": "a tired man sweating on a sofa pointing a remote control at a split air conditioner, frustrated face, shirt wet with sweat, inside a modern apartment in downtown San Miguel de Tucumán, Argentina, even soft daylight, shot on Sony A7 IV, 50mm f/1.4, natural colors, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-20",
+   "usada": false
+  },
+  {
+   "archivo": "banco/gas/0/ae5034949e.jpg",
+   "guion": "gas",
+   "escena": 0,
+   "prompt": "a woman standing under a split air conditioner holding her hand up to feel the air, disappointed expression, hot room, inside a family home in Yerba Buena, Tucumán, with the green San Javier hills visible through the window, soft golden hour light through the window, smartphone photo taken by the homeowner, iPhone 15 Pro main camera, natural light, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-20",
+   "usada": false
+  },
+  {
+   "archivo": "banco/no_prende/0/a6ddf40bcd.jpg",
+   "guion": "no_prende",
+   "escena": 0,
+   "prompt": "a woman pressing the buttons of an air conditioner remote control, frustrated, split unit off on the wall, in a bright Argentine home in Tucumán with large windows and plants, warm late afternoon sunlight, candid documentary photo, Fujifilm X-T5, 23mm f/2, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-20",
+   "usada": false
+  },
+  {
+   "archivo": "banco/verano/2/6d5545568c.jpg",
+   "guion": "verano",
+   "escena": 2,
+   "prompt": "friends enjoying a cool living room with drinks while it's sunny outside, split on the wall, in a bright Argentine home in Tucumán with large windows and plants, even soft daylight, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-20",
+   "usada": false
   }
  ],
  "llenando": true

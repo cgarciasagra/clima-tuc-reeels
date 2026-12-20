@@ -1,4 +1,23 @@
 {
- "imagenes": [],
+ "imagenes": [
+  {
+   "archivo": "banco/factura/0/55eb7eddae.jpg",
+   "guion": "factura",
+   "escena": 0,
+   "prompt": "a woman looking at an electricity bill on her phone with a shocked expression, inside a modern apartment in downtown San Miguel de Tucumán, Argentina, warm evening interior lighting, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-20",
+   "usada": false
+  },
+  {
+   "archivo": "banco/limpieza/1/86c46ae228.jpg",
+   "guion": "limpieza",
+   "escena": 1,
+   "prompt": "close-up of a dirty air conditioner evaporator coil full of dust and lint, inside a typical middle-class house in San Miguel de Tucumán, Argentina, warm late afternoon sunlight, smartphone photo taken by the homeowner, iPhone 15 Pro main camera, natural light, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-20",
+   "usada": false
+  }
+ ],
  "llenando": true
 }

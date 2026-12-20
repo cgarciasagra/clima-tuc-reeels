@@ -1,14 +1,19 @@
 {
   "templates": [
-    "factura"
+    "factura",
+    "verano"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
-    "Enfría mejor y gasta menos"
+    "Enfría mejor y gasta menos",
+    "Llegó el calor tucumano",
+    "Dormí tranquilo todo el verano"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
-    "an HVAC technician cleaning a split air conditioner while a homeowner watches"
+    "an HVAC technician cleaning a split air conditioner while a homeowner watches",
+    "a family arriving home sweating on a hot sunny afternoon, carrying shopping bags",
+    "friends enjoying a cool living room with drinks while it's sunny outside, split on the wall"
   ],
   "runs": [
     {
@@ -26,6 +31,25 @@
       "voz": "es-AR-TomasNeural",
       "file": "climatuc-20261220-0729-factura.mp4",
       "published": {}
+    },
+    {
+      "date": "2026-12-20T11:56-03:00",
+      "template": "verano",
+      "seed": 1797778571,
+      "images": [
+        "cloudflare",
+        "cloudflare"
+      ],
+      "textos": [
+        "Llegó el calor tucumano",
+        "Dormí tranquilo todo el verano"
+      ],
+      "voz": "es-AR-ElenaNeural",
+      "file": "climatuc-20261220-1156-verano.mp4",
+      "published": {
+        "facebook": "1962208815160518",
+        "instagram": "18023461589955747"
+      }
     }
   ]
 }

@@ -1,6 +1,31 @@
 {
-  "templates": [],
-  "textos": [],
-  "imagenes": [],
-  "runs": []
+  "templates": [
+    "factura"
+  ],
+  "textos": [
+    "¿Gastás mucho de luz con el aire?",
+    "Enfría mejor y gasta menos"
+  ],
+  "imagenes": [
+    "a couple reviewing bills at the dining table, concerned",
+    "an HVAC technician cleaning a split air conditioner while a homeowner watches"
+  ],
+  "runs": [
+    {
+      "date": "2026-12-20T07:29-03:00",
+      "template": "factura",
+      "seed": 1797762540,
+      "images": [
+        "banco",
+        "cloudflare"
+      ],
+      "textos": [
+        "¿Gastás mucho de luz con el aire?",
+        "Enfría mejor y gasta menos"
+      ],
+      "voz": "es-AR-TomasNeural",
+      "file": "climatuc-20261220-0729-factura.mp4",
+      "published": {}
+    }
+  ]
 }

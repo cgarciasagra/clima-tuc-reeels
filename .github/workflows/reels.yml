@@ -2,10 +2,9 @@ name: Reels Clima Tuc
 
 on:
   schedule:
-    # Horario UTC. Tucumán = UTC-3  →  11:17 y 19:43 hora de Tucumán.
+    # Horario UTC. Tucumán = UTC-3  →  19:43 hora de Tucumán (1 reel por día).
     # Publica todos los días (2 reels ≈ 6.200 neuronas de Cloudflare).
     # Para dejarle más cupo a Nexsal, borrá uno de los dos horarios (1 reel ≈ 3.090 neuronas).
-    - cron: "17 14 * * *"
     - cron: "43 22 * * *"
   workflow_dispatch:
     inputs:

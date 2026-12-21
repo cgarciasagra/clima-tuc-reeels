@@ -33,7 +33,7 @@ cloudflare:
 # Llenado automático con "histéresis":
 #   - si quedan <= minimo imágenes sin usar → Clima Tuc genera hasta imagenes_por_dia por día
 #   - cuando llega a objetivo → deja de generar y el cupo queda libre para Nexsal
-# Con 2 reels por día se usan 4 imágenes por día.
+# Con 1 reel por día se usan 2 imágenes por día.
 banco:
   activo: true
   minimo: 24              # ~6 días de reels: ahí vuelve a llenar

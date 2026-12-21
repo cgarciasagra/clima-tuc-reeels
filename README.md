@@ -13,7 +13,7 @@ Cada reel:
 - cierra con una **placa final**: "Llamanos, tenemos la solución" con el teléfono y el WhatsApp.
 - cambia la paleta de colores, la animación, el movimiento de cámara y los hashtags.
 - usa imágenes de un **banco** que se llena con el cupo sobrante de Nexsal
-- se publica **todos los días, 2 veces** (11:17 y 19:43, hora de Tucumán) en la Página de Facebook y en Instagram.
+- se publica **todos los días a las 19:43** (hora de Tucumán) en la Página de Facebook y en Instagram.
 
 ---
 
@@ -36,7 +36,7 @@ Las imágenes se generan con **FLUX.2 klein 9B** en Cloudflare Workers AI, en la
 - Las imágenes **no se generan cuando se arma cada reel**: se generan por tandas y se guardan en `banco/`.
 - El workflow **"Banco de imágenes"** corre a las **20:10**, justo antes del reinicio. Así Nexsal usa el cupo durante el día y Clima Tuc aprovecha lo que sobra, hasta 6 imágenes por noche (unas 9.300 neuronas).
 - **Llenado automático:** cuando quedan **24 imágenes o menos**, Clima Tuc vuelve a generar. Cuando llega a **90**, para y el cupo queda 100% para Nexsal hasta que el banco vuelva a bajar.
-- Los reels consumen **4 imágenes por día** (2 reels de 2 imágenes). Cada imagen se usa una sola vez. Las usadas se borran a los 7 días para que el repositorio no crezca sin fin.
+- Los reels consumen **2 imágenes por día** (1 reel de 2 imágenes). Cada imagen se usa una sola vez. Las usadas se borran a los 7 días para que el repositorio no crezca sin fin.
 - Si un día el banco no tiene imagen para una escena, el reel la genera en el momento. Eso se puede desactivar con `generar_en_vivo: false`.
 - Todos los números se ajustan en `config/settings.yml`, sección `banco`.
 

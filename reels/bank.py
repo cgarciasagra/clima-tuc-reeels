@@ -73,28 +73,19 @@ def llenar(max_imagenes=None, log=print):
     log(f"▶ Llenando banco: hay {stock}, objetivo {b['objetivo']}, hoy hasta {n} imágenes")
     rng = random.Random()
     hechas = 0
-    while hechas < n:
-        # Prioriza las frases con menos imágenes en stock (solo escenas que usan los reels)
-        candidatos = []
-        for t in templates:
-            for e, sc in enumerate(t["scenes"]):
-                if "variantes" not in sc:
-                    continue
-                for v in sc["variantes"]:
-                    stock = len(disponibles(idx, t["id"], e, v["prompts"]))
-                    candidatos.append((stock, rng.random(), t, e, v["prompts"]))
-        candidatos.sort(key=lambda c: (c[0], c[1]))
-        _, _, t, e, prompts = candidatos[0]
+    mes = dt.date.today().month
+
+    def stock(t, e, v=None):
+        sc = t["scenes"][e]
+        vs = [v] if v else sc["variantes"]
+        return sum(len(disponibles(idx, t["id"], e, x["prompts"])) for x in vs)
+
+    def generar(t, e, prompts):
         prompt = build_prompt(rng.choice(prompts), rng)
         seed = rng.randint(1, 2_000_000_000)
-        try:
-            img, prov = generate_image(prompt, {**settings, "image_providers": b["proveedores"]}, seed, log=log)
-        except RuntimeError as err:
-            log(f"✖ Se cortó la tanda ({hechas} generadas): {str(err).splitlines()[-1]}")
-            break
+        img, prov = generate_image(prompt, {**settings, "image_providers": b["proveedores"]}, seed, log=log)
         if prov == "placeholder":
-            log("✖ Solo hay imágenes de prueba disponibles; no se guardan en el banco.")
-            break
+            raise RuntimeError("solo hay imágenes de prueba")
         h = hashlib.sha1(f"{seed}{prompt}".encode()).hexdigest()[:10]
         dest = BANK_DIR / t["id"] / str(e)
         dest.mkdir(parents=True, exist_ok=True)
@@ -103,9 +94,32 @@ def llenar(max_imagenes=None, log=print):
         idx["imagenes"].append({"archivo": str(path.relative_to(ROOT)), "guion": t["id"], "escena": e,
                                 "prompt": prompt, "proveedor": prov, "creada": dt.date.today().isoformat(),
                                 "usada": False})
-        hechas += 1
-        log(f"   + {t['id']}/escena {e + 1} ({hechas}/{n})")
         save_index(idx)
+
+    while hechas < n:
+        # Elige el guion con menos reels completos guardados (prioriza los de esta época del año)
+        cands = []
+        for t in templates:
+            if not all("variantes" in t["scenes"][e] for e in (0, 2)):
+                continue
+            en_temporada = mes in t.get("months", range(1, 13))
+            pares = min(stock(t, 0), stock(t, 2))
+            cands.append((0 if en_temporada else 1, pares, rng.random(), t))
+        cands.sort(key=lambda c: c[:3])
+        t = cands[0][3]
+        try:
+            for e in (0, 2):     # completa el par: la escena que falte, con la frase de menos stock
+                if hechas >= n:
+                    break
+                if stock(t, e) > min(stock(t, 0), stock(t, 2)):
+                    continue    # esta escena ya tiene más imágenes que la otra: no hace falta
+                v = min(t["scenes"][e]["variantes"], key=lambda x: (stock(t, e, x), rng.random()))
+                generar(t, e, v["prompts"])
+                hechas += 1
+                log(f"   + {t['id']}/escena {e + 1}: «{v['texto']}» ({hechas}/{n})")
+        except RuntimeError as err:
+            log(f"✖ Se cortó la tanda ({hechas} generadas): {str(err).splitlines()[-1]}")
+            break
     debe_llenar(idx, settings)
     save_index(idx)
     log(f"✔ Banco: {len(disponibles(idx))} imágenes disponibles")

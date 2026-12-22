@@ -32,7 +32,18 @@ def es_dia_clima_tuc(settings):
     return paridad == (1 if modo == "odd" else 0)
 
 
-def pick_template(templates, state, settings, month, rng, forced=None):
+def stock_escena(banco_idx, tpl, e, variante=None):
+    """Cuántas imágenes del banco sirven para esa escena (o para una frase puntual)."""
+    if banco_idx is None:
+        return 0
+    sc = tpl["scenes"][e]
+    if "variantes" not in sc:
+        return len(bank.disponibles(banco_idx, tpl["id"], e))
+    vs = [variante] if variante else sc["variantes"]
+    return sum(len(bank.disponibles(banco_idx, tpl["id"], e, v["prompts"])) for v in vs)
+
+
+def pick_template(templates, state, settings, month, rng, forced=None, banco_idx=None):
     if forced:
         for t in templates:
             if t["id"] == forced:
@@ -41,6 +52,17 @@ def pick_template(templates, state, settings, month, rng, forced=None):
     pool = [t for t in templates if month in t.get("months", range(1, 13))]
     recent = state["templates"][-settings["avoid_last_templates"]:]
     fresh = [t for t in pool if t["id"] not in recent] or pool
+    if banco_idx is not None:
+        # 1º: guiones con imágenes guardadas para las dos escenas (no depende del cupo de hoy)
+        for grupo in (fresh, pool):
+            completos = [t for t in grupo if stock_escena(banco_idx, t, 0) and stock_escena(banco_idx, t, 2)]
+            if completos:
+                return rng.choice(completos)
+        # 2º: guiones con al menos una escena en el banco
+        for grupo in (fresh, pool):
+            parciales = [t for t in grupo if stock_escena(banco_idx, t, 0) or stock_escena(banco_idx, t, 2)]
+            if parciales:
+                return rng.choice(parciales)
     return rng.choice(fresh)
 
 
@@ -52,15 +74,17 @@ def pick_fresh(options, recent, rng):
     return rng.choice(fresh)
 
 
-def choose_variants(tpl, state, rng):
+def choose_variants(tpl, state, rng, banco_idx=None):
     recent_t = set(state.get("textos", [])[-80:])
     recent_p = set(state.get("imagenes", [])[-120:])
     scenes = []
-    for sc in tpl["scenes"]:
+    for e, sc in enumerate(tpl["scenes"]):
         if "variantes" in sc:
             # Cada frase trae sus propias imágenes: la imagen siempre coincide con el texto
             vs = sc["variantes"]
-            frescas = [v for v in vs if v["texto"] not in recent_t] or vs
+            con_stock = [v for v in vs if stock_escena(banco_idx, tpl, e, v)] if banco_idx is not None else []
+            base = con_stock or vs          # prioriza frases que ya tienen imagen en el banco
+            frescas = [v for v in base if v["texto"] not in recent_t] or base
             v = rng.choice(frescas)
             prompt = pick_fresh(v["prompts"], recent_p, rng)
             scenes.append({"text": v["texto"], "prompt": prompt, "prompts_ok": list(v["prompts"])})
@@ -118,10 +142,11 @@ def main():
     seed = args.seed if args.seed is not None else int(now.timestamp())
     rng = random.Random(seed)
     state = load_state()
-    tpl = pick_template(templates, state, settings, now.month, rng, args.template)
+    banco_idx = bank.load_index() if settings.get("banco", {}).get("activo") else None
+    tpl = pick_template(templates, state, settings, now.month, rng, args.template, banco_idx)
     print(f"▶ Guion: {tpl['id']} (seed {seed})")
 
-    scenes, body = choose_variants(tpl, state, rng)
+    scenes, body = choose_variants(tpl, state, rng, banco_idx)
     n = settings["video"].get("escenas_por_reel", len(scenes))
     if n == 1:
         scenes = scenes[:1]
@@ -130,8 +155,6 @@ def main():
     # Índice de cada escena elegida dentro del guion (para buscarla en el banco)
     n_total = len(tpl["scenes"])
     idx_escenas = [0] + list(range(n_total - (len(scenes) - 1), n_total)) if len(scenes) < n_total else list(range(n_total))
-    banco_idx = bank.load_index() if settings.get("banco", {}).get("activo") else None
-
     images, prompts, providers = [], [], []
     for i, sc in enumerate(scenes):
         print(f" • Escena {i + 1}: {sc['text']}")

@@ -73,6 +73,60 @@
    "proveedor": "cloudflare",
    "creada": "2026-12-20",
    "usada": false
+  },
+  {
+   "archivo": "banco/olor/0/f62c9105a6.jpg",
+   "guion": "olor",
+   "escena": 0,
+   "prompt": "a man covering his nose with his hand in a bedroom with a split air conditioner running, in a bright Argentine home in Tucumán with large windows and plants, warm late afternoon sunlight, smartphone photo taken by the homeowner, iPhone 15 Pro main camera, natural light, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-22",
+   "usada": false
+  },
+  {
+   "archivo": "banco/olor/2/c1620c14a4.jpg",
+   "guion": "olor",
+   "escena": 2,
+   "prompt": "an HVAC technician spraying disinfectant into a split air conditioner, in a bright Argentine home in Tucumán with large windows and plants, warm evening interior lighting, smartphone photo taken by the homeowner, iPhone 15 Pro main camera, natural light, the technician is a Latin American man in his 50s with grey hair, wearing a dark blue one-piece work coverall (mameluco) with sleeves rolled up, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-22",
+   "usada": false
+  },
+  {
+   "archivo": "banco/ruido/0/0df225f176.jpg",
+   "guion": "ruido",
+   "escena": 0,
+   "prompt": "a man standing on his balcony looking worried at a vibrating outdoor air conditioner unit, on the terrace of a house in Yerba Buena, Tucumán, with the San Javier mountains in the background, warm evening interior lighting, shot on Sony A7 IV, 50mm f/1.4, natural colors, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-22",
+   "usada": false
+  },
+  {
+   "archivo": "banco/instalacion/2/355f5acda9.jpg",
+   "guion": "instalacion",
+   "escena": 2,
+   "prompt": "an HVAC technician handing the remote control to a smiling homeowner under a newly installed split, inside a modern apartment in downtown San Miguel de Tucumán, Argentina, warm late afternoon sunlight, smartphone photo taken by the homeowner, iPhone 15 Pro main camera, natural light, the technician is a Latin American man in his 50s with grey hair, wearing a navy blue one-piece work coverall (mameluco) with reflective stripes, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-22",
+   "usada": false
+  },
+  {
+   "archivo": "banco/gas/2/129ffc9b84.jpg",
+   "guion": "gas",
+   "escena": 2,
+   "prompt": "an HVAC technician reading a digital refrigerant scale and gauges next to an outdoor unit, on a balcony of an apartment building in Tucumán, Argentina, with jacaranda and lapacho trees, soft golden hour light through the window, shot on Sony A7 IV, 50mm f/1.4, natural colors, the technician is a young Latin American man with short dark hair, wearing a dark blue one-piece work coverall (mameluco) with sleeves rolled up, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-22",
+   "usada": false
+  },
+  {
+   "archivo": "banco/no_enfria/0/0b6c0b19e7.jpg",
+   "guion": "no_enfria",
+   "escena": 0,
+   "prompt": "a tired man sweating on a sofa pointing a remote control at a split air conditioner, frustrated face, shirt wet with sweat, in a bright Argentine home in Tucumán with large windows and plants, warm evening interior lighting, shot on Sony A7 IV, 50mm f/1.4, natural colors, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-22",
+   "usada": false
   }
  ],
  "llenando": true

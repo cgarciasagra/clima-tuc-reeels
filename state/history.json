@@ -2,7 +2,8 @@
   "templates": [
     "factura",
     "verano",
-    "instalacion"
+    "instalacion",
+    "no_enfria"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
@@ -10,7 +11,9 @@
     "Llegó el calor tucumano",
     "Dormí tranquilo todo el verano",
     "¿Te mudaste con tu split?",
-    "Te lo instalamos ya"
+    "Te lo instalamos ya",
+    "¿Te morís de calor en casa?",
+    "Lo revisamos y lo arreglamos"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
@@ -18,7 +21,9 @@
     "a family arriving home sweating on a hot sunny afternoon, carrying shopping bags",
     "friends enjoying a cool living room with drinks while it's sunny outside, split on the wall",
     "a couple in a new apartment surrounded by moving boxes, an uninstalled split air conditioner unit on the floor",
-    "a newly installed clean split air conditioner on a wall of a modern bedroom, neat pipe cover, soft daylight"
+    "a newly installed clean split air conditioner on a wall of a modern bedroom, neat pipe cover, soft daylight",
+    "a grandmother fanning herself with a hand fan in an armchair, a glass of cold water on the table, split air conditioner on the wall",
+    "an HVAC technician kneeling next to an outdoor air conditioner condenser unit connecting gauge hoses"
   ],
   "runs": [
     {
@@ -73,6 +78,25 @@
       "published": {
         "facebook": "1194711126467328",
         "instagram": "17871376197680497"
+      }
+    },
+    {
+      "date": "2026-12-22T20:17-03:00",
+      "template": "no_enfria",
+      "seed": 1797981420,
+      "images": [
+        "banco",
+        "cloudflare"
+      ],
+      "textos": [
+        "¿Te morís de calor en casa?",
+        "Lo revisamos y lo arreglamos"
+      ],
+      "voz": "es-AR-ElenaNeural",
+      "file": "climatuc-20261222-2017-no_enfria.mp4",
+      "published": {
+        "facebook": "1157412510615072",
+        "instagram": "18109486118013203"
       }
     }
   ]

@@ -129,6 +129,60 @@
    "proveedor": "cloudflare",
    "creada": "2026-12-22",
    "usada": false
+  },
+  {
+   "archivo": "banco/ruido/0/7d52ecb0b7.jpg",
+   "guion": "ruido",
+   "escena": 0,
+   "prompt": "a man standing on his balcony looking worried at a vibrating outdoor air conditioner unit, on the façade of a house in San Miguel de Tucumán, Argentina, even soft daylight, candid documentary photo, Fujifilm X-T5, 23mm f/2, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-23",
+   "usada": false
+  },
+  {
+   "archivo": "banco/ruido/2/3e494fbd4b.jpg",
+   "guion": "ruido",
+   "escena": 2,
+   "prompt": "an HVAC technician listening closely to an indoor split unit while holding a screwdriver, inside a modern apartment in downtown San Miguel de Tucumán, Argentina, warm evening interior lighting, shot on Sony A7 IV, 50mm f/1.4, natural colors, the technician is a young Latin American man with short dark hair, wearing a grey and blue one-piece mechanic coverall (mameluco), tool belt, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-23",
+   "usada": false
+  },
+  {
+   "archivo": "banco/no_prende/2/b9d1d8f199.jpg",
+   "guion": "no_prende",
+   "escena": 2,
+   "prompt": "a split air conditioner turned on with its display lit, a technician smiling with thumbs up, inside a family home in Yerba Buena, Tucumán, with the green San Javier hills visible through the window, warm evening interior lighting, candid documentary photo, Fujifilm X-T5, 23mm f/2, the technician is a young Latin American woman with her hair tied back, wearing a navy blue one-piece work coverall (mameluco) with reflective stripes, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-23",
+   "usada": false
+  },
+  {
+   "archivo": "banco/verano/0/37f5419f4e.jpg",
+   "guion": "verano",
+   "escena": 0,
+   "prompt": "a homeowner looking up at a split air conditioner in a living room, bright summer sun through the window, thinking, in a bright Argentine home in Tucumán with large windows and plants, even soft daylight, smartphone photo taken by the homeowner, iPhone 15 Pro main camera, natural light, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-23",
+   "usada": false
+  },
+  {
+   "archivo": "banco/verano/2/47b18fc6ac.jpg",
+   "guion": "verano",
+   "escena": 2,
+   "prompt": "an HVAC technician cleaning an outdoor air conditioner condenser with a brush, on the façade of a house in San Miguel de Tucumán, Argentina, soft golden hour light through the window, candid documentary photo, Fujifilm X-T5, 23mm f/2, the technician is a young Latin American woman with her hair tied back, wearing a navy blue one-piece work coverall (mameluco) with reflective stripes, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-23",
+   "usada": false
+  },
+  {
+   "archivo": "banco/factura/0/9cd0216989.jpg",
+   "guion": "factura",
+   "escena": 0,
+   "prompt": "a couple reviewing bills at the dining table, concerned, inside a modern apartment in downtown San Miguel de Tucumán, Argentina, warm evening interior lighting, editorial lifestyle photography, 35mm, available light, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-23",
+   "usada": false
   }
  ],
  "llenando": true

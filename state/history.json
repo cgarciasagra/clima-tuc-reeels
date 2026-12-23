@@ -3,7 +3,8 @@
     "factura",
     "verano",
     "instalacion",
-    "no_enfria"
+    "no_enfria",
+    "ruido"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
@@ -13,7 +14,9 @@
     "¿Te mudaste con tu split?",
     "Te lo instalamos ya",
     "¿Te morís de calor en casa?",
-    "Lo revisamos y lo arreglamos"
+    "Lo revisamos y lo arreglamos",
+    "¿Tu aire hace ruidos raros?",
+    "Revisión a domicilio"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
@@ -23,7 +26,9 @@
     "a couple in a new apartment surrounded by moving boxes, an uninstalled split air conditioner unit on the floor",
     "a newly installed clean split air conditioner on a wall of a modern bedroom, neat pipe cover, soft daylight",
     "a grandmother fanning herself with a hand fan in an armchair, a glass of cold water on the table, split air conditioner on the wall",
-    "an HVAC technician kneeling next to an outdoor air conditioner condenser unit connecting gauge hoses"
+    "an HVAC technician kneeling next to an outdoor air conditioner condenser unit connecting gauge hoses",
+    "a woman frowning and listening closely to a noisy split air conditioner in her living room",
+    "an HVAC technician inspecting the fan of an outdoor air conditioner condenser unit with a flashlight"
   ],
   "runs": [
     {
@@ -97,6 +102,25 @@
       "published": {
         "facebook": "1157412510615072",
         "instagram": "18109486118013203"
+      }
+    },
+    {
+      "date": "2026-12-23T20:20-03:00",
+      "template": "ruido",
+      "seed": 1798068035,
+      "images": [
+        "banco",
+        "banco"
+      ],
+      "textos": [
+        "¿Tu aire hace ruidos raros?",
+        "Revisión a domicilio"
+      ],
+      "voz": "es-AR-TomasNeural",
+      "file": "climatuc-20261223-2020-ruido.mp4",
+      "published": {
+        "facebook": "1720930759588416",
+        "instagram": "17918974575593029"
       }
     }
   ]

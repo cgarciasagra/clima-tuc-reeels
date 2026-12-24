@@ -4,7 +4,8 @@
     "verano",
     "instalacion",
     "no_enfria",
-    "ruido"
+    "ruido",
+    "gas"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
@@ -16,7 +17,9 @@
     "¿Te morís de calor en casa?",
     "Lo revisamos y lo arreglamos",
     "¿Tu aire hace ruidos raros?",
-    "Revisión a domicilio"
+    "Revisión a domicilio",
+    "¿Tira aire pero no enfría?",
+    "Carga de gas profesional"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
@@ -28,7 +31,9 @@
     "a grandmother fanning herself with a hand fan in an armchair, a glass of cold water on the table, split air conditioner on the wall",
     "an HVAC technician kneeling next to an outdoor air conditioner condenser unit connecting gauge hoses",
     "a woman frowning and listening closely to a noisy split air conditioner in her living room",
-    "an HVAC technician inspecting the fan of an outdoor air conditioner condenser unit with a flashlight"
+    "an HVAC technician inspecting the fan of an outdoor air conditioner condenser unit with a flashlight",
+    "a woman standing under a split air conditioner holding her hand up to feel the air, disappointed expression, hot room",
+    "an HVAC technician reading a digital refrigerant scale and gauges next to an outdoor unit"
   ],
   "runs": [
     {
@@ -121,6 +126,25 @@
       "published": {
         "facebook": "1720930759588416",
         "instagram": "17918974575593029"
+      }
+    },
+    {
+      "date": "2026-12-24T20:22-03:00",
+      "template": "gas",
+      "seed": 1798154551,
+      "images": [
+        "banco",
+        "banco"
+      ],
+      "textos": [
+        "¿Tira aire pero no enfría?",
+        "Carga de gas profesional"
+      ],
+      "voz": "es-AR-TomasNeural",
+      "file": "climatuc-20261224-2022-gas.mp4",
+      "published": {
+        "facebook": "1917641069590602",
+        "instagram": "18110674259642524"
       }
     }
   ]

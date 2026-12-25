@@ -241,6 +241,60 @@
    "proveedor": "cloudflare",
    "creada": "2026-12-24",
    "usada": false
+  },
+  {
+   "archivo": "banco/factura/2/83291acc96.jpg",
+   "guion": "factura",
+   "escena": 2,
+   "prompt": "a happy woman looking at a lower electricity bill, smiling, inside a family home in Yerba Buena, Tucumán, with the green San Javier hills visible through the window, even soft daylight, candid documentary photo, Fujifilm X-T5, 23mm f/2, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-25",
+   "usada": false
+  },
+  {
+   "archivo": "banco/no_prende/0/a0322ee96a.jpg",
+   "guion": "no_prende",
+   "escena": 0,
+   "prompt": "close-up of a blinking indicator light on a split air conditioner display panel, in a bright Argentine home in Tucumán with large windows and plants, bright natural midday light, smartphone photo taken by the homeowner, iPhone 15 Pro main camera, natural light, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-25",
+   "usada": false
+  },
+  {
+   "archivo": "banco/no_prende/2/dd5fedb649.jpg",
+   "guion": "no_prende",
+   "escena": 2,
+   "prompt": "an HVAC technician explaining a repair to a homeowner in the living room, pointing at a split, inside a family home in Yerba Buena, Tucumán, with the green San Javier hills visible through the window, soft golden hour light through the window, candid documentary photo, Fujifilm X-T5, 23mm f/2, the technician is a Latin American man in his 30s, wearing a grey and blue one-piece mechanic coverall (mameluco), tool belt, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-25",
+   "usada": false
+  },
+  {
+   "archivo": "banco/gotea/0/a9f5140af8.jpg",
+   "guion": "gotea",
+   "escena": 0,
+   "prompt": "a wet stain on a painted wall under a split air conditioner, water running down, close-up, in a bright Argentine home in Tucumán with large windows and plants, soft golden hour light through the window, candid documentary photo, Fujifilm X-T5, 23mm f/2, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-25",
+   "usada": false
+  },
+  {
+   "archivo": "banco/gotea/2/12ea33f3e0.jpg",
+   "guion": "gotea",
+   "escena": 2,
+   "prompt": "an HVAC technician cleaning the drain pipe of a split air conditioner with a small pump and tools, inside a family home in Yerba Buena, Tucumán, with the green San Javier hills visible through the window, even soft daylight, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, the technician is a Latin American man in his 40s with a short beard, wearing a navy blue one-piece work coverall (mameluco) with reflective stripes, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-25",
+   "usada": false
+  },
+  {
+   "archivo": "banco/gas/0/b7d205f2d3.jpg",
+   "guion": "gas",
+   "escena": 0,
+   "prompt": "a woman standing under a split air conditioner holding her hand up to feel the air, disappointed expression, hot room, inside a house in Tafí Viejo, Tucumán, Argentina, with brick walls and tiled floors, bright natural midday light, smartphone photo taken by the homeowner, iPhone 15 Pro main camera, natural light, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-25",
+   "usada": false
   }
  ],
  "llenando": true

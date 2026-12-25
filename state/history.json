@@ -5,7 +5,8 @@
     "instalacion",
     "no_enfria",
     "ruido",
-    "gas"
+    "gas",
+    "no_prende"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
@@ -19,7 +20,9 @@
     "¿Tu aire hace ruidos raros?",
     "Revisión a domicilio",
     "¿Tira aire pero no enfría?",
-    "Carga de gas profesional"
+    "Carga de gas profesional",
+    "¿Tu aire no prende?",
+    "Lo revivimos"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
@@ -33,7 +36,9 @@
     "a woman frowning and listening closely to a noisy split air conditioner in her living room",
     "an HVAC technician inspecting the fan of an outdoor air conditioner condenser unit with a flashlight",
     "a woman standing under a split air conditioner holding her hand up to feel the air, disappointed expression, hot room",
-    "an HVAC technician reading a digital refrigerant scale and gauges next to an outdoor unit"
+    "an HVAC technician reading a digital refrigerant scale and gauges next to an outdoor unit",
+    "a woman pressing the buttons of an air conditioner remote control, frustrated, split unit off on the wall",
+    "an HVAC technician replacing a capacitor inside an outdoor air conditioner unit, toolbox nearby"
   ],
   "runs": [
     {
@@ -145,6 +150,25 @@
       "published": {
         "facebook": "1917641069590602",
         "instagram": "18110674259642524"
+      }
+    },
+    {
+      "date": "2026-12-25T20:16-03:00",
+      "template": "no_prende",
+      "seed": 1798240572,
+      "images": [
+        "banco",
+        "banco"
+      ],
+      "textos": [
+        "¿Tu aire no prende?",
+        "Lo revivimos"
+      ],
+      "voz": "es-AR-ElenaNeural",
+      "file": "climatuc-20261225-2016-no_prende.mp4",
+      "published": {
+        "facebook": "3536186006566919",
+        "instagram": "17883227985567345"
       }
     }
   ]

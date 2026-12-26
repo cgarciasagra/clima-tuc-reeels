@@ -6,7 +6,8 @@
     "no_enfria",
     "ruido",
     "gas",
-    "no_prende"
+    "no_prende",
+    "limpieza"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
@@ -22,7 +23,9 @@
     "¿Tira aire pero no enfría?",
     "Carga de gas profesional",
     "¿Tu aire no prende?",
-    "Lo revivimos"
+    "Lo revivimos",
+    "¿Hace cuánto no limpiás tu aire?",
+    "Lo dejamos impecable"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
@@ -38,7 +41,9 @@
     "a woman standing under a split air conditioner holding her hand up to feel the air, disappointed expression, hot room",
     "an HVAC technician reading a digital refrigerant scale and gauges next to an outdoor unit",
     "a woman pressing the buttons of an air conditioner remote control, frustrated, split unit off on the wall",
-    "an HVAC technician replacing a capacitor inside an outdoor air conditioner unit, toolbox nearby"
+    "an HVAC technician replacing a capacitor inside an outdoor air conditioner unit, toolbox nearby",
+    "close-up of dust and dirt covering the vents of a wall-mounted split air conditioner",
+    "an HVAC technician washing a split air conditioner with a pressure sprayer, plastic collection bag catching dirty water"
   ],
   "runs": [
     {
@@ -169,6 +174,25 @@
       "published": {
         "facebook": "3536186006566919",
         "instagram": "17883227985567345"
+      }
+    },
+    {
+      "date": "2026-12-26T20:12-03:00",
+      "template": "limpieza",
+      "seed": 1798326729,
+      "images": [
+        "banco",
+        "banco"
+      ],
+      "textos": [
+        "¿Hace cuánto no limpiás tu aire?",
+        "Lo dejamos impecable"
+      ],
+      "voz": "es-AR-ElenaNeural",
+      "file": "climatuc-20261226-2012-limpieza.mp4",
+      "published": {
+        "facebook": "40762232996755895",
+        "instagram": "17919634551590723"
       }
     }
   ]

@@ -299,6 +299,60 @@
    "proveedor": "cloudflare",
    "creada": "2026-12-25",
    "usada": false
+  },
+  {
+   "archivo": "banco/gas/2/02ea105a24.jpg",
+   "guion": "gas",
+   "escena": 2,
+   "prompt": "a woman reading a book comfortably on a sofa under a running split air conditioner, relaxed, inside a house in Tafí Viejo, Tucumán, Argentina, with brick walls and tiled floors, warm late afternoon sunlight, shot on Sony A7 IV, 50mm f/1.4, natural colors, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-27",
+   "usada": false
+  },
+  {
+   "archivo": "banco/gotea/0/a5853f4741.jpg",
+   "guion": "gotea",
+   "escena": 0,
+   "prompt": "water drops dripping from the bottom of an indoor split air conditioner unit onto a tiled floor, a small puddle, close-up, in a bright Argentine home in Tucumán with large windows and plants, warm evening interior lighting, candid documentary photo, Fujifilm X-T5, 23mm f/2, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-27",
+   "usada": false
+  },
+  {
+   "archivo": "banco/gotea/2/c961d54c35.jpg",
+   "guion": "gotea",
+   "escena": 2,
+   "prompt": "an HVAC technician cleaning the drain pipe of a split air conditioner with a small pump and tools, inside a modern apartment in downtown San Miguel de Tucumán, Argentina, even soft daylight, smartphone photo taken by the homeowner, iPhone 15 Pro main camera, natural light, the technician is a Latin American man in his 40s with a short beard, wearing a grey and blue one-piece mechanic coverall (mameluco), tool belt, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-27",
+   "usada": false
+  },
+  {
+   "archivo": "banco/comercios/2/1dd6141ed2.jpg",
+   "guion": "comercios",
+   "escena": 2,
+   "prompt": "an HVAC technician on a ladder servicing an air conditioner in a commercial space, inside a family home in Yerba Buena, Tucumán, with the green San Javier hills visible through the window, bright natural midday light, editorial lifestyle photography, 35mm, available light, the technician is a Latin American man in his 30s, wearing a grey and blue one-piece mechanic coverall (mameluco), tool belt, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-27",
+   "usada": false
+  },
+  {
+   "archivo": "banco/limpieza/0/2c8b8b869e.jpg",
+   "guion": "limpieza",
+   "escena": 0,
+   "prompt": "close-up of dust and dirt covering the vents of a wall-mounted split air conditioner, in a bright Argentine home in Tucumán with large windows and plants, even soft daylight, shot on Sony A7 IV, 50mm f/1.4, natural colors, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-27",
+   "usada": false
+  },
+  {
+   "archivo": "banco/limpieza/2/dff45bc450.jpg",
+   "guion": "limpieza",
+   "escena": 2,
+   "prompt": "an HVAC technician putting a clean filter back into a split air conditioner, satisfied smile, in a bright Argentine home in Tucumán with large windows and plants, soft golden hour light through the window, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, the technician is a young Latin American man with short dark hair, wearing a navy blue one-piece work coverall (mameluco) with reflective stripes, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-27",
+   "usada": false
   }
  ],
  "llenando": true

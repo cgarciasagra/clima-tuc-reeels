@@ -7,7 +7,8 @@
     "ruido",
     "gas",
     "no_prende",
-    "limpieza"
+    "limpieza",
+    "gotea"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
@@ -25,7 +26,9 @@
     "¿Tu aire no prende?",
     "Lo revivimos",
     "¿Hace cuánto no limpiás tu aire?",
-    "Lo dejamos impecable"
+    "Lo dejamos impecable",
+    "¿Tu aire llora agua?",
+    "Chau goteo"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
@@ -43,7 +46,9 @@
     "a woman pressing the buttons of an air conditioner remote control, frustrated, split unit off on the wall",
     "an HVAC technician replacing a capacitor inside an outdoor air conditioner unit, toolbox nearby",
     "close-up of dust and dirt covering the vents of a wall-mounted split air conditioner",
-    "an HVAC technician washing a split air conditioner with a pressure sprayer, plastic collection bag catching dirty water"
+    "an HVAC technician washing a split air conditioner with a pressure sprayer, plastic collection bag catching dirty water",
+    "water drops dripping from the bottom of an indoor split air conditioner unit onto a tiled floor, a small puddle, close-up",
+    "an HVAC technician cleaning the drain pipe of a split air conditioner with a small pump and tools"
   ],
   "runs": [
     {
@@ -193,6 +198,25 @@
       "published": {
         "facebook": "40762232996755895",
         "instagram": "17919634551590723"
+      }
+    },
+    {
+      "date": "2026-12-27T20:14-03:00",
+      "template": "gotea",
+      "seed": 1798413260,
+      "images": [
+        "banco",
+        "banco"
+      ],
+      "textos": [
+        "¿Tu aire llora agua?",
+        "Chau goteo"
+      ],
+      "voz": "es-AR-TomasNeural",
+      "file": "climatuc-20261227-2014-gotea.mp4",
+      "published": {
+        "facebook": "1532630142410177",
+        "instagram": "18093259778294887"
       }
     }
   ]

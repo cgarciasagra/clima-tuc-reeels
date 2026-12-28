@@ -8,7 +8,8 @@
     "gas",
     "no_prende",
     "limpieza",
-    "gotea"
+    "gotea",
+    "factura"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
@@ -28,7 +29,9 @@
     "¿Hace cuánto no limpiás tu aire?",
     "Lo dejamos impecable",
     "¿Tu aire llora agua?",
-    "Chau goteo"
+    "Chau goteo",
+    "¿Te llegó cara la luz?",
+    "Mantenimiento es ahorro"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
@@ -48,7 +51,9 @@
     "close-up of dust and dirt covering the vents of a wall-mounted split air conditioner",
     "an HVAC technician washing a split air conditioner with a pressure sprayer, plastic collection bag catching dirty water",
     "water drops dripping from the bottom of an indoor split air conditioner unit onto a tiled floor, a small puddle, close-up",
-    "an HVAC technician cleaning the drain pipe of a split air conditioner with a small pump and tools"
+    "an HVAC technician cleaning the drain pipe of a split air conditioner with a small pump and tools",
+    "a woman looking at an electricity bill on her phone with a shocked expression",
+    "a happy woman looking at a lower electricity bill, smiling"
   ],
   "runs": [
     {
@@ -217,6 +222,25 @@
       "published": {
         "facebook": "1532630142410177",
         "instagram": "18093259778294887"
+      }
+    },
+    {
+      "date": "2026-12-28T20:24-03:00",
+      "template": "factura",
+      "seed": 1798500286,
+      "images": [
+        "banco",
+        "banco"
+      ],
+      "textos": [
+        "¿Te llegó cara la luz?",
+        "Mantenimiento es ahorro"
+      ],
+      "voz": "es-AR-ElenaNeural",
+      "file": "climatuc-20261228-2024-factura.mp4",
+      "published": {
+        "facebook": "1551049346940561",
+        "instagram": "17928266346460894"
       }
     }
   ]

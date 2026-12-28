@@ -1,16 +1,6 @@
 {
  "imagenes": [
   {
-   "archivo": "banco/factura/0/55eb7eddae.jpg",
-   "guion": "factura",
-   "escena": 0,
-   "prompt": "a woman looking at an electricity bill on her phone with a shocked expression, inside a modern apartment in downtown San Miguel de Tucumán, Argentina, warm evening interior lighting, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
-   "proveedor": "cloudflare",
-   "creada": "2026-12-20",
-   "usada": true,
-   "usada_el": "2026-12-20"
-  },
-  {
    "archivo": "banco/limpieza/1/86c46ae228.jpg",
    "guion": "limpieza",
    "escena": 1,
@@ -354,6 +344,60 @@
    "prompt": "an HVAC technician putting a clean filter back into a split air conditioner, satisfied smile, in a bright Argentine home in Tucumán with large windows and plants, soft golden hour light through the window, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, the technician is a young Latin American man with short dark hair, wearing a navy blue one-piece work coverall (mameluco) with reflective stripes, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
    "proveedor": "cloudflare",
    "creada": "2026-12-27",
+   "usada": false
+  },
+  {
+   "archivo": "banco/factura/0/e2eea05f31.jpg",
+   "guion": "factura",
+   "escena": 0,
+   "prompt": "a woman looking at an electricity bill on her phone with a shocked expression, in a bright Argentine home in Tucumán with large windows and plants, even soft daylight, shot on Sony A7 IV, 50mm f/1.4, natural colors, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-28",
+   "usada": false
+  },
+  {
+   "archivo": "banco/factura/2/aced7656cf.jpg",
+   "guion": "factura",
+   "escena": 2,
+   "prompt": "an HVAC technician cleaning a split air conditioner while a homeowner watches, inside a family home in Yerba Buena, Tucumán, with the green San Javier hills visible through the window, warm late afternoon sunlight, smartphone photo taken by the homeowner, iPhone 15 Pro main camera, natural light, the technician is a Latin American man in his 50s with grey hair, wearing a grey and blue one-piece mechanic coverall (mameluco), tool belt, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-28",
+   "usada": false
+  },
+  {
+   "archivo": "banco/gas/0/c2534b61b9.jpg",
+   "guion": "gas",
+   "escena": 0,
+   "prompt": "frost and ice forming on the copper pipes of an outdoor air conditioner unit, close-up, on a balcony of an apartment building in Tucumán, Argentina, with jacaranda and lapacho trees, soft golden hour light through the window, candid documentary photo, Fujifilm X-T5, 23mm f/2, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-28",
+   "usada": false
+  },
+  {
+   "archivo": "banco/gas/2/c54a4d8fba.jpg",
+   "guion": "gas",
+   "escena": 2,
+   "prompt": "an HVAC technician connecting a refrigerant gas cylinder and a manifold gauge to an outdoor air conditioner unit, on the terrace of a house in Yerba Buena, Tucumán, with the San Javier mountains in the background, even soft daylight, candid documentary photo, Fujifilm X-T5, 23mm f/2, the technician is a young Latin American woman with her hair tied back, wearing a grey and blue one-piece mechanic coverall (mameluco), tool belt, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-28",
+   "usada": false
+  },
+  {
+   "archivo": "banco/verano/0/aa124f80c2.jpg",
+   "guion": "verano",
+   "escena": 0,
+   "prompt": "a scorching summer sun over a street with trees, heat haze, people walking with umbrellas for shade, on the terrace of a house in Yerba Buena, Tucumán, with the San Javier mountains in the background, warm evening interior lighting, editorial lifestyle photography, 35mm, available light, the people are an Argentine woman in her 40s, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-28",
+   "usada": false
+  },
+  {
+   "archivo": "banco/comercios/0/b61a57a846.jpg",
+   "guion": "comercios",
+   "escena": 0,
+   "prompt": "a café interior with customers fanning themselves on a hot afternoon, inside a house in Tafí Viejo, Tucumán, Argentina, with brick walls and tiled floors, even soft daylight, smartphone photo taken by the homeowner, iPhone 15 Pro main camera, natural light, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-28",
    "usada": false
   }
  ],

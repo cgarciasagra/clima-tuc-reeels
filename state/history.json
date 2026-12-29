@@ -9,7 +9,8 @@
     "no_prende",
     "limpieza",
     "gotea",
-    "factura"
+    "factura",
+    "urgencia"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
@@ -31,7 +32,9 @@
     "¿Tu aire llora agua?",
     "Chau goteo",
     "¿Te llegó cara la luz?",
-    "Mantenimiento es ahorro"
+    "Mantenimiento es ahorro",
+    "¿Se cortó el aire justo hoy?",
+    "Vamos hoy mismo"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
@@ -53,7 +56,9 @@
     "water drops dripping from the bottom of an indoor split air conditioner unit onto a tiled floor, a small puddle, close-up",
     "an HVAC technician cleaning the drain pipe of a split air conditioner with a small pump and tools",
     "a woman looking at an electricity bill on her phone with a shocked expression",
-    "a happy woman looking at a lower electricity bill, smiling"
+    "a happy woman looking at a lower electricity bill, smiling",
+    "a sweaty man sitting in a hot dark living room at night, a split air conditioner off, using phone light",
+    "an HVAC technician repairing an outdoor air conditioner unit with concentration"
   ],
   "runs": [
     {
@@ -241,6 +246,25 @@
       "published": {
         "facebook": "1551049346940561",
         "instagram": "17928266346460894"
+      }
+    },
+    {
+      "date": "2026-12-29T20:15-03:00",
+      "template": "urgencia",
+      "seed": 1798586114,
+      "images": [
+        "banco",
+        "banco"
+      ],
+      "textos": [
+        "¿Se cortó el aire justo hoy?",
+        "Vamos hoy mismo"
+      ],
+      "voz": "es-AR-TomasNeural",
+      "file": "climatuc-20261229-2015-urgencia.mp4",
+      "published": {
+        "facebook": "1178069671505604",
+        "instagram": "17923245729476091"
       }
     }
   ]

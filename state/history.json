@@ -10,7 +10,8 @@
     "limpieza",
     "gotea",
     "factura",
-    "urgencia"
+    "urgencia",
+    "verano"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
@@ -34,7 +35,9 @@
     "¿Te llegó cara la luz?",
     "Mantenimiento es ahorro",
     "¿Se cortó el aire justo hoy?",
-    "Vamos hoy mismo"
+    "Vamos hoy mismo",
+    "Se vienen los 40°",
+    "Que no te agarre el verano"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
@@ -58,7 +61,9 @@
     "a woman looking at an electricity bill on her phone with a shocked expression",
     "a happy woman looking at a lower electricity bill, smiling",
     "a sweaty man sitting in a hot dark living room at night, a split air conditioner off, using phone light",
-    "an HVAC technician repairing an outdoor air conditioner unit with concentration"
+    "an HVAC technician repairing an outdoor air conditioner unit with concentration",
+    "a scorching summer sun over a street with trees, heat haze, people walking with umbrellas for shade",
+    "a family sleeping comfortably in a cool bedroom with a split air conditioner on the wall, night, soft blue light"
   ],
   "runs": [
     {
@@ -265,6 +270,24 @@
       "published": {
         "facebook": "1178069671505604",
         "instagram": "17923245729476091"
+      }
+    },
+    {
+      "date": "2026-12-30T20:17-03:00",
+      "template": "verano",
+      "seed": 1798672643,
+      "images": [
+        "banco",
+        "banco"
+      ],
+      "textos": [
+        "Se vienen los 40°",
+        "Que no te agarre el verano"
+      ],
+      "voz": "es-AR-TomasNeural",
+      "file": "climatuc-20261230-2017-verano.mp4",
+      "published": {
+        "facebook": "1644161847023737"
       }
     }
   ]

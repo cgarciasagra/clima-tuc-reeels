@@ -11,7 +11,8 @@
     "gotea",
     "factura",
     "urgencia",
-    "verano"
+    "verano",
+    "olor"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
@@ -37,7 +38,9 @@
     "¿Se cortó el aire justo hoy?",
     "Vamos hoy mismo",
     "Se vienen los 40°",
-    "Que no te agarre el verano"
+    "Que no te agarre el verano",
+    "¿Huele a humedad tu split?",
+    "Limpieza y desinfección"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
@@ -63,7 +66,9 @@
     "a sweaty man sitting in a hot dark living room at night, a split air conditioner off, using phone light",
     "an HVAC technician repairing an outdoor air conditioner unit with concentration",
     "a scorching summer sun over a street with trees, heat haze, people walking with umbrellas for shade",
-    "a family sleeping comfortably in a cool bedroom with a split air conditioner on the wall, night, soft blue light"
+    "a family sleeping comfortably in a cool bedroom with a split air conditioner on the wall, night, soft blue light",
+    "a woman wrinkling her nose with a disgusted expression standing below a split air conditioner",
+    "an HVAC technician spraying disinfectant into a split air conditioner"
   ],
   "runs": [
     {
@@ -288,6 +293,25 @@
       "file": "climatuc-20261230-2017-verano.mp4",
       "published": {
         "facebook": "1644161847023737"
+      }
+    },
+    {
+      "date": "2026-12-31T20:17-03:00",
+      "template": "olor",
+      "seed": 1798759022,
+      "images": [
+        "banco",
+        "banco"
+      ],
+      "textos": [
+        "¿Huele a humedad tu split?",
+        "Limpieza y desinfección"
+      ],
+      "voz": "es-AR-ElenaNeural",
+      "file": "climatuc-20261231-2017-olor.mp4",
+      "published": {
+        "facebook": "1210157938212563",
+        "instagram": "17928527685457102"
       }
     }
   ]

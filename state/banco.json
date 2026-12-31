@@ -19,16 +19,6 @@
    "usada": false
   },
   {
-   "archivo": "banco/ruido/2/6c09bc70a5.jpg",
-   "guion": "ruido",
-   "escena": 2,
-   "prompt": "an HVAC technician listening closely to an indoor split unit while holding a screwdriver, in a bright Argentine home in Tucumán with large windows and plants, soft golden hour light through the window, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, the technician is a young Latin American woman with her hair tied back, wearing a navy blue one-piece work coverall (mameluco) with reflective stripes, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
-   "proveedor": "cloudflare",
-   "creada": "2026-12-20",
-   "usada": true,
-   "usada_el": "2026-12-23"
-  },
-  {
    "archivo": "banco/gas/0/ae5034949e.jpg",
    "guion": "gas",
    "escena": 0,
@@ -77,16 +67,6 @@
    "creada": "2026-12-22",
    "usada": true,
    "usada_el": "2026-12-31"
-  },
-  {
-   "archivo": "banco/ruido/0/0df225f176.jpg",
-   "guion": "ruido",
-   "escena": 0,
-   "prompt": "a man standing on his balcony looking worried at a vibrating outdoor air conditioner unit, on the terrace of a house in Yerba Buena, Tucumán, with the San Javier mountains in the background, warm evening interior lighting, shot on Sony A7 IV, 50mm f/1.4, natural colors, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
-   "proveedor": "cloudflare",
-   "creada": "2026-12-22",
-   "usada": true,
-   "usada_el": "2026-12-23"
   },
   {
    "archivo": "banco/instalacion/2/355f5acda9.jpg",
@@ -448,6 +428,60 @@
    "prompt": "an HVAC technician listening closely to an indoor split unit while holding a screwdriver, inside a house in Tafí Viejo, Tucumán, Argentina, with brick walls and tiled floors, bright natural midday light, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, the technician is a Latin American man in his 30s, wearing a grey and blue one-piece mechanic coverall (mameluco), tool belt, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
    "proveedor": "cloudflare",
    "creada": "2026-12-29",
+   "usada": false
+  },
+  {
+   "archivo": "banco/olor/0/bc50a48b72.jpg",
+   "guion": "olor",
+   "escena": 0,
+   "prompt": "a man covering his nose with his hand in a bedroom with a split air conditioner running, inside a family home in Yerba Buena, Tucumán, with the green San Javier hills visible through the window, warm evening interior lighting, candid documentary photo, Fujifilm X-T5, 23mm f/2, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-31",
+   "usada": false
+  },
+  {
+   "archivo": "banco/olor/2/4ac4ceb6f4.jpg",
+   "guion": "olor",
+   "escena": 2,
+   "prompt": "an HVAC technician wearing gloves cleaning the blower of a split air conditioner with a pressure sprayer, inside a house in Tafí Viejo, Tucumán, Argentina, with brick walls and tiled floors, warm late afternoon sunlight, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, the technician is a Latin American man in his 30s, wearing a dark blue one-piece work coverall (mameluco) with sleeves rolled up, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-31",
+   "usada": false
+  },
+  {
+   "archivo": "banco/verano/0/499ba4162c.jpg",
+   "guion": "verano",
+   "escena": 0,
+   "prompt": "a scorching summer sun over a street with trees, heat haze, people walking with umbrellas for shade, on a balcony of an apartment building in Tucumán, Argentina, with jacaranda and lapacho trees, warm evening interior lighting, candid documentary photo, Fujifilm X-T5, 23mm f/2, the people are Argentine people, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-31",
+   "usada": false
+  },
+  {
+   "archivo": "banco/verano/2/1374b79dfb.jpg",
+   "guion": "verano",
+   "escena": 2,
+   "prompt": "friends enjoying a cool living room with drinks while it's sunny outside, split on the wall, inside a house in Tafí Viejo, Tucumán, Argentina, with brick walls and tiled floors, bright natural midday light, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-31",
+   "usada": false
+  },
+  {
+   "archivo": "banco/instalacion/0/0267cf21d4.jpg",
+   "guion": "instalacion",
+   "escena": 0,
+   "prompt": "a man opening the box of a brand new split air conditioner in his living room, excited, inside a house in Tafí Viejo, Tucumán, Argentina, with brick walls and tiled floors, warm late afternoon sunlight, shot on Canon EOS R5, 35mm f/1.8, shallow depth of field, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-31",
+   "usada": false
+  },
+  {
+   "archivo": "banco/instalacion/2/72169b93fb.jpg",
+   "guion": "instalacion",
+   "escena": 2,
+   "prompt": "two HVAC technicians installing an indoor split air conditioner unit on a wall using a level and a drill, inside a house in Tafí Viejo, Tucumán, Argentina, with brick walls and tiled floors, soft golden hour light through the window, candid documentary photo, Fujifilm X-T5, 23mm f/2, the technician is a Latin American man in his 40s with a short beard, wearing a dark blue one-piece work coverall (mameluco) with sleeves rolled up, no logos, hyperrealistic RAW photo, indistinguishable from a real photograph, natural skin texture with pores and small imperfections, realistic hands with five fingers, accurate reflections and shadows, subtle film grain, true-to-life colors, sharp focus on the subject, everyday real home (not a showroom), vertical 9:16 composition, subject in the middle third with free space above and below, no text, no letters, no words, no logos, no brand names, no watermark, no illustration, no CGI, no 3D render",
+   "proveedor": "cloudflare",
+   "creada": "2026-12-31",
    "usada": false
   }
  ],

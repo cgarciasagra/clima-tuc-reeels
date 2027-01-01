@@ -12,7 +12,8 @@
     "factura",
     "urgencia",
     "verano",
-    "olor"
+    "olor",
+    "no_enfria"
   ],
   "textos": [
     "¿Gastás mucho de luz con el aire?",
@@ -40,7 +41,9 @@
     "Se vienen los 40°",
     "Que no te agarre el verano",
     "¿Huele a humedad tu split?",
-    "Limpieza y desinfección"
+    "Limpieza y desinfección",
+    "¿Te abandonó tu aire acondicionado?",
+    "Lo dejamos helado"
   ],
   "imagenes": [
     "a couple reviewing bills at the dining table, concerned",
@@ -68,7 +71,9 @@
     "a scorching summer sun over a street with trees, heat haze, people walking with umbrellas for shade",
     "a family sleeping comfortably in a cool bedroom with a split air conditioner on the wall, night, soft blue light",
     "a woman wrinkling her nose with a disgusted expression standing below a split air conditioner",
-    "an HVAC technician spraying disinfectant into a split air conditioner"
+    "an HVAC technician spraying disinfectant into a split air conditioner",
+    "a tired man sweating on a sofa pointing a remote control at a split air conditioner, frustrated face, shirt wet with sweat",
+    "an HVAC technician measuring the cold air temperature coming out of a split air conditioner with a digital thermometer, smiling"
   ],
   "runs": [
     {
@@ -312,6 +317,25 @@
       "published": {
         "facebook": "1210157938212563",
         "instagram": "17928527685457102"
+      }
+    },
+    {
+      "date": "2027-01-01T20:14-03:00",
+      "template": "no_enfria",
+      "seed": 1798845273,
+      "images": [
+        "banco",
+        "banco"
+      ],
+      "textos": [
+        "¿Te abandonó tu aire acondicionado?",
+        "Lo dejamos helado"
+      ],
+      "voz": "es-AR-ElenaNeural",
+      "file": "climatuc-20270101-2014-no_enfria.mp4",
+      "published": {
+        "facebook": "2402254243650471",
+        "instagram": "18164419726544252"
       }
     }
   ]
